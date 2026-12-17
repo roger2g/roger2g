@@ -1,15 +1,38 @@
-# Gustavo Rogerio
+# Hi there, I'm Gustavo Silva 👋
 
-Web Developer.
+**Full Stack Developer | React • Next.js • TypeScript • Vue.js • Node.js • PostgreSQL**
 
-[![Instagram Badge](https://img.shields.io/badge/-gustavooroger-145873?style=flat&logo=instagram&logoColor=white&link=https://www.instagram.com/gustavooroger/)](https://www.instagram.com/gustavooroger/) 
-[![Linkedin Badge](https://img.shields.io/badge/-Gustavo%20Rogério-145873?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/gustavo-rogerio/)](https://www.linkedin.com/in/gustavo-rogerio/) 
-[![Gmail Badge](https://img.shields.io/badge/-gustavo.rogerio.c@gmail.com-145873?style=flat&logo=Gmail&logoColor=white&link=mailto:gustavorogeriodev@gmail.com)](mailto:gustavorogeriodev@gmail.com)
+[![LinkedIn Badge](https://img.shields.io/badge/-Gustavo%20Silva-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-rogerio/)
+[![Gmail Badge](https://img.shields.io/badge/-gustavorogeriodev@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:gustavorogeriodev@gmail.com)
 
-Crazy about the best web development technologies.
+---
 
-"Try once, twice, three times and if possible try the fourth, fifth and as many times as necessary. Just don't give up on your first attempts, persistence is the friend of achievement. If you want to get where most people don't, do what most people don't do."
+### 🚀 About Me
 
-### Main Skills
+Full Stack Developer with hands-on experience building and maintaining commercial **ERP and healthcare management systems**, including inventory control, electronic invoicing, and medical scheduling modules.
 
-[![My Skills](https://skillicons.dev/icons?i=js,typescript,nodejs,react,postgresql)](https://skillicons.dev)
+Currently focused on developing fast, scalable, end-to-end web applications using **React, Next.js, TypeScript, Firebase, and Neon (PostgreSQL)**, combining clean code practices with strong problem-solving skills honed in high-pressure environments.
+
+- 🔭 **Currently building:** Modern full-stack web applications with Next.js, TypeScript, and PostgreSQL
+- 🌱 **Currently studying:** System Architecture, Automated Testing, and AI/LLM integrations for web products
+- 💬 **Ask me about:** React, Next.js, TypeScript, Vue.js, SQL, and ERP business logic
+- 📫 **How to reach me:** [gustavorogeriodev@gmail.com](mailto:gustavorogeriodev@gmail.com)
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+[![Frontend Skills](https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,html,css,tailwind)](https://skillicons.dev)
+
+**Backend & Databases**
+[![Backend Skills](https://skillicons.dev/icons?i=nodejs,php,postgres,firebase,mysql)](https://skillicons.dev)
+
+**Tools & Workflow**
+[![Tools Skills](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel)](https://skillicons.dev)
+
+---
+
+### 📊 GitHub Stats
+
+![Gustavo's GitHub stats](https://github-readme-stats.vercel.app/api?username=roger2g&show_icons=true&theme=tokyonight&hide_border=true)
