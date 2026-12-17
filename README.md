@@ -23,12 +23,15 @@ Currently focused on developing fast, scalable, end-to-end web applications usin
 ### 🛠️ Tech Stack
 
 **Frontend**
+
 [![Frontend Skills](https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,html,css,tailwind)](https://skillicons.dev)
 
 **Backend & Databases**
+
 [![Backend Skills](https://skillicons.dev/icons?i=nodejs,php,postgres,firebase,mysql)](https://skillicons.dev)
 
 **Tools & Workflow**
+
 [![Tools Skills](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel)](https://skillicons.dev)
 
 ---
